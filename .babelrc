@@ -7,9 +7,7 @@
       "libraryName": "lodash"
     }, "lodash"
     ],
-    ["import", { "libraryName": "antd", "libraryDirectory": "es", "style": true }, "ant"],
-    ["import", { "libraryName": "antd-mobile", "libraryDirectory": "lib"}, "antd-mobile"]
-
+    ["import", { "libraryName": "antd", "libraryDirectory": "es", "style": true }, "ant"]
   ],
   "presets": [
     "@babel/preset-react",

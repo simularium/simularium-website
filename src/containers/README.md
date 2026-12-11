@@ -13,8 +13,7 @@ result of calling a selector with `state` as it's one and only argument.
 
 Like more simple components, containers are placed in folders named by their display name, and are written in an `index.tsx`
 file. Unlike components, containers cannot have "subcontainers." The rendering logic of containers should be simple, but in
-the case that it is not, containers should have tests that assert the logic works as intended--use `enzyme`s `shallow`
-or `mount` utilities to accomplish these tests. Container tests are found in a `test/` folder within the container's directory.
+the case that it is not, containers should have tests that assert the logic works as intended. Container tests are found in a `test/` folder within the container's directory.
 
 ### Styling
 
