@@ -2,7 +2,6 @@ import * as React from "react";
 import { connect } from "react-redux";
 import { Waypoint } from "react-waypoint";
 import PlotlyPlot from "react-plotly.js";
-import { PlotData } from "plotly.js";
 // TODO: Use changeTime action to allow updating of app time by dragging the
 // time indicator bar
 // import { ActionCreator } from "redux";
@@ -71,14 +70,14 @@ class Plot extends React.Component<PlotProps, PlotState> {
             // Position the time indicator line at current time (the time indicator should be the last
             // plot trace in `data` because we pushed it to `data` in componentDidMount())
             const lastTrace = data[data.length - 1];
-            if (lastTrace.name === TIME_INDICATOR_LINE) {
-                (lastTrace as PlotData).x = [time, time];
+            if (lastTrace.name === TIME_INDICATOR_LINE && "x" in lastTrace) {
+                lastTrace.x = [time, time];
             }
         }
 
         return (
             <Waypoint
-                key={layout.title as string}
+                key={plotConfig.key}
                 onEnter={() => this.setState({ isInView: true })}
                 onLeave={() => this.setState({ isInView: false })}
                 topOffset={50}
