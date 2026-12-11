@@ -2,7 +2,6 @@ import { AvailableEngines } from "../state/trajectory/conversion-data-types";
 
 export const APP_ID = "simularium-ui";
 export const API_VERSION = "v1";
-export const HEADER_HEIGHT = 113;
 export const URL_PARAM_KEY_FILE_NAME = "trajFileName";
 export const URL_PARAM_KEY_USER_URL = "trajUrl";
 export const URL_PARAM_KEY_TIME = "t";
@@ -29,7 +28,6 @@ export const FORUM_BUG_REPORT_URL =
 export const GITHUB_URL = "https://github.com/simularium";
 export const ISSUE_URL =
     "https://github.com/simularium/simularium-website/issues";
-export const CONTACT_FORM_URL = "https://forms.gle/mwoJjaj3PcbTVStU7";
 export const CYTOSIM_URL = "https://gitlab.com/f.nedelec/cytosim";
 export const PHYSICELL_URL = "http://physicell.org/";
 export const READDY_URL = "https://readdy.github.io/";
