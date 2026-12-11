@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from "react";
+import { useEffect, useState, useRef } from "react";
 import { useHotkeys, useIsHotkeyPressed } from "react-hotkeys-hook";
 
 import { IconGlyphs } from "../../constants/interfaces";
@@ -57,9 +57,8 @@ const CameraControls = ({
     const isModifierKey = (key: string) =>
         CAMERA_MODE_MODIFIER_KEYS.includes(key);
 
+    const isPressed = useIsHotkeyPressed();
     const getModifierKeyPressed = () => {
-        const isPressed = useIsHotkeyPressed();
-
         return CAMERA_MODE_MODIFIER_KEYS.reduce((acc, key) => {
             if (isPressed(key)) {
                 acc = key;
@@ -85,7 +84,7 @@ const CameraControls = ({
         "*",
         () => {
             const currentModifierKeyPressed = getModifierKeyPressed();
-            if (!!currentModifierKeyPressed) {
+            if (currentModifierKeyPressed) {
                 return setKeyPressed(currentModifierKeyPressed);
             }
             return setKeyPressed("");

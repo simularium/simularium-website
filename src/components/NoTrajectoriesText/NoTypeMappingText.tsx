@@ -1,5 +1,3 @@
-import * as React from "react";
-
 import { TUTORIAL_PATHNAME } from "../../routes";
 import { DOWNLOAD_URL } from "../../constants";
 

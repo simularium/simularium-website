@@ -84,12 +84,15 @@ export default async (
             simulariumFileIndex
         ] as ISimulariumFile;
         // build the geoAssets as mapping name-value pairs:
-        const geoAssets = selectedFiles.reduce((acc, cur, index) => {
-            if (index !== simulariumFileIndex) {
-                acc[cur.name] = parsedFiles[index] as string;
-            }
-            return acc;
-        }, {} as { [key: string]: string });
+        const geoAssets = selectedFiles.reduce(
+            (acc, cur, index) => {
+                if (index !== simulariumFileIndex) {
+                    acc[cur.name] = parsedFiles[index] as string;
+                }
+                return acc;
+            },
+            {} as { [key: string]: string }
+        );
         const fileName = selectedFiles[simulariumFileIndex].name;
 
         loadFunction({

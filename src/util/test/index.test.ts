@@ -435,17 +435,17 @@ describe("User Url handling", () => {
         it("it returns true if the trajectory is hosted online", () => {
             const cloudTrajectoryUrl = `simularium?${URL_PARAM_KEY_USER_URL}=url`;
             const result = isOnlineTrajectory(cloudTrajectoryUrl);
-            expect(result).toBeTruthy;
+            expect(result).toBeTruthy();
         });
         it("true if the trajectory is one of our networked models", () => {
             const networkedUrl = `simularium?${URL_PARAM_KEY_FILE_NAME}=url`;
             const result = isOnlineTrajectory(networkedUrl);
-            expect(result).toBeTruthy;
+            expect(result).toBeTruthy();
         });
         it("it returns false if no relevant url params are present", () => {
             const url = `simularium?other_url_param=value`;
             const result = isOnlineTrajectory(url);
-            expect(result).toBeFalsy;
+            expect(result).toBeFalsy();
         });
     });
     describe("getIconGlyphClasses", () => {

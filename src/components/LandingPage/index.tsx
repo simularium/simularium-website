@@ -179,12 +179,14 @@ const LandingPage = (): JSX.Element => {
                                 </a>
                             </div>
                             <p>
-                                Blair Lyons, Eric Isaac, Na Hyung Choi, Thao P.
-                                Do, Justin Domingus, Janet Iwasa, Andrew
-                                Leonard, Megan Riel-Mehan, Emily Rodgers, Lisa
-                                Schaefbauer, Daniel Toloudis, Olivia
-                                Waltner, Lyndsay Wilhelm & Graham T. Johnson.
-                                Nature Methods (2022).
+                                Blair Lyons,&nbsp;Eric Isaac,&nbsp;Na Hyung
+                                Choi,&nbsp;Thao P. Do,&nbsp;Justin
+                                Domingus,&nbsp;Janet Iwasa,&nbsp;Andrew
+                                Leonard,&nbsp;Megan Riel-Mehan,&nbsp;Emily
+                                Rodgers,&nbsp;Lisa Schaefbauer,&nbsp;Daniel
+                                Toloudis,&nbsp;Olivia Waltner,&nbsp;Lyndsay
+                                Wilhelm&nbsp;&&nbsp;Graham T. Johnson. Nature
+                                Methods (2022).
                                 <br />
                                 https://doi.org/10.1038/s41592-022-01442-1
                             </p>

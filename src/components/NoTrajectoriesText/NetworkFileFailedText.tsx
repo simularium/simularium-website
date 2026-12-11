@@ -1,4 +1,3 @@
-import * as React from "react";
 import { FORUM_BUG_REPORT_URL, ISSUE_URL } from "../../constants";
 
 import styles from "./style.module.css";

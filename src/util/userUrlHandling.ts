@@ -22,7 +22,7 @@ export const urlCheck = (urlToCheck: any): string => {
      * and I made the http(s) required
      */
     const regEx =
-        /(https?:\/\/)([\w\-]){0,200}(\.[a-zA-Z][^\-])([\/\w]*)*\/?\??([^\n\r]*)?([^\n\r]*)/g;
+        /(https?:\/\/)([\w-]){0,200}(\.[a-zA-Z][^-])([/\w]*)*\/?\??([^\n\r]*)?([^\n\r]*)/g;
     if (regEx.test(urlToCheck)) {
         return urlToCheck;
     }

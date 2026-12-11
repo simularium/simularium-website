@@ -37,7 +37,10 @@ describe("state utilities", () => {
         const typeToDescriptionMap: TypeToDescriptionMap = {
             [ACTION_CONSTANT]: {
                 accepts: (action: AnyAction): action is Action =>
-                    action.hasOwnProperty("arbitraryProp"),
+                    Object.prototype.hasOwnProperty.call(
+                        action,
+                        "arbitraryProp"
+                    ),
                 perform: (state: Partial<State>, action: AnyAction) => ({
                     ...state,
                     flag: action.arbitraryProp,

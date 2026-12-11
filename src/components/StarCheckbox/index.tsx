@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import classNames from "classnames";
 import { Tooltip } from "antd";
 import { CheckboxProps } from "antd/lib/checkbox";
