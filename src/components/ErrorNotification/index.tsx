@@ -1,4 +1,3 @@
-import * as React from "react";
 import { notification } from "antd";
 import { ErrorLevel } from "@aics/simularium-viewer";
 

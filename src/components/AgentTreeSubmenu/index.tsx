@@ -1,4 +1,3 @@
-import React from "react";
 import { Checkbox as AntdCheckbox } from "antd";
 import { map, noop } from "lodash";
 import { CheckboxChangeEvent, CheckboxOptionType } from "antd/lib/checkbox";

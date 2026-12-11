@@ -8,12 +8,7 @@ import { getIconGlyphClasses } from "../../util";
 import styles from "./style.module.css";
 
 type OmittedProps =
-    | "onCancel"
-    | "closable"
-    | "title"
-    | "footer"
-    | "open"
-    | "centered";
+    "onCancel" | "closable" | "title" | "footer" | "open" | "centered";
 interface CustomModalProps extends Omit<ModalProps, OmittedProps> {
     closeHandler: () => void;
     titleText?: string;

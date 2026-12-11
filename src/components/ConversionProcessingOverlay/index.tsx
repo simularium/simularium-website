@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Divider, Spin } from "antd";
 
 import { ButtonClass } from "../../constants/interfaces";

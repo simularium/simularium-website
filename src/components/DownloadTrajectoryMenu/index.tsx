@@ -1,4 +1,3 @@
-import React from "react";
 import { ISimulariumFile } from "@aics/simularium-viewer";
 
 import { DOWNLOAD_URL } from "../../constants";

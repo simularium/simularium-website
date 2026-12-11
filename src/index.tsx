@@ -128,6 +128,6 @@ console.log("Simularium Website Version " + SIMULARIUM_WEBSITE_VERSION);
 console.log("Simularium Viewer Version " + SIMULARIUM_VIEWER_VERSION);
 
 const container: HTMLElement | null = document.getElementById(APP_ID);
-// eslint-disable-next-line @typescript-eslint/no-non-null-assertion
+
 const root = createRoot(container!);
 root.render(<App />);

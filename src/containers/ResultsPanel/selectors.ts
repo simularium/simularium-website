@@ -171,9 +171,8 @@ export const getPlotDataConfiguredForPlotly = createSelector(
                 plot.data.length
             );
             const data: Data[] = configureData(plot.data);
-            const shouldRenderTimeIndicator = getShouldRenderTimeIndicator(
-                plot
-            );
+            const shouldRenderTimeIndicator =
+                getShouldRenderTimeIndicator(plot);
             return {
                 key: plot.layout.title,
                 data: data,

@@ -1,27 +1,15 @@
 {
-  "compilerOptions": {
-    "allowJs": true,
-    "allowSyntheticDefaultImports": true,
-    "downlevelIteration": true,
-    "jsx": "react",
-    "lib": ["DOM", "ES2015", "ES6", "DOM.Iterable", "ScriptHost"],
-    "moduleResolution": "Node",
-    "skipLibCheck": true,
-    "noEmit": true,
-    "preserveConstEnums": true,
-    "sourceMap": true,
-    "strict": true,
-    "module": "ESNext",
-    "resolveJsonModule": true,
-    "esModuleInterop": true,
-    "plugins": [
-      {
-        "name": "typescript-plugin-css-modules",
-        
-      }
-    ]
-  },
-  "include": [
-    "src/**/*"
-  ]
+    "compilerOptions": {
+        "target": "ES2022",
+        "lib": ["ES2022", "DOM", "DOM.Iterable"],
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "jsx": "react-jsx",
+        "strict": true,
+        "isolatedModules": true,
+        "resolveJsonModule": true,
+        "skipLibCheck": true,
+        "noEmit": true
+    },
+    "include": ["src"]
 }

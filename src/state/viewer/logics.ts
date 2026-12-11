@@ -9,9 +9,8 @@ import { SET_IS_PLAYING } from "./constants";
 const setPlayingLogic = createLogic({
     process(deps: ReduxLogicDeps) {
         const { getState, action } = deps;
-        const controller: SimulariumController = getSimulariumController(
-            getState()
-        );
+        const controller: SimulariumController =
+            getSimulariumController(getState());
         if (action.payload && controller) {
             controller.resume();
         } else if (controller) {

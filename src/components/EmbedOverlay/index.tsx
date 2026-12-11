@@ -1,5 +1,3 @@
-import React from "react";
-
 import styles from "./style.module.css";
 
 // interface ViewerOverlayTargetProps {
@@ -8,7 +6,7 @@ import styles from "./style.module.css";
 // for the embed view
 // }
 
-const EmbedOverlay = ({}): JSX.Element | null => {
+const EmbedOverlay = (): JSX.Element | null => {
     return <div className={styles.container}></div>;
 };
 

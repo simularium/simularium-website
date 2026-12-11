@@ -1,4 +1,3 @@
-import * as React from "react";
 import ScaleBarImage from "../../assets/scale-bar.svg";
 
 import styles from "./style.module.css";

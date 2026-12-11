@@ -10,7 +10,7 @@ import SimulariumViewer, {
     TimeData,
 } from "@aics/simularium-viewer";
 import "@aics/simularium-viewer/style/style.css";
-import { AgentData } from "@aics/simularium-viewer/type-declarations/simularium/types";
+import type { AgentData } from "@aics/simularium-viewer";
 import { connect } from "react-redux";
 import { Modal } from "antd";
 import Bowser from "bowser";

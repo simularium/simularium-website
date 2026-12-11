@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { ActionCreator } from "redux";
 import { connect } from "react-redux";
 import { Upload, Select, Divider, Input } from "antd";
