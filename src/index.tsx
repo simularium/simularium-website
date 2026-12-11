@@ -107,11 +107,7 @@ const App = () => {
         <Provider store={store}>
             <StyleProvider>
                 <Layout>
-                    <BrowserRouter
-                        basename={
-                            process.env.GH_BUILD ? "/simularium-website/" : ""
-                        }
-                    >
+                    <BrowserRouter>
                         <ScrollToTop />
                         {location.pathname !== EMBED_PATHNAME && (
                             <Header>
@@ -127,7 +123,7 @@ const App = () => {
 };
 
 // vars filled at build time using webpack DefinePlugin
-console.log("Welcome to Simularium " + SIMULARIUM_BUILD_ENVIRONMENT + " build");
+console.log("Welcome to Simularium " + import.meta.env.MODE + " build");
 console.log("Simularium Website Version " + SIMULARIUM_WEBSITE_VERSION);
 console.log("Simularium Viewer Version " + SIMULARIUM_VIEWER_VERSION);
 

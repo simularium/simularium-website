@@ -8,6 +8,7 @@ build/
 .project
 .settings/
 .env
+*.local
 .vscode/
 coverage/
 dev

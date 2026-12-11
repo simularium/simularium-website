@@ -30,7 +30,8 @@ To run this application in development:
 1. `pnpm install` to install dependencies. You need Node (the version in `.nvmrc`) and [pnpm](https://pnpm.io/installation); the pnpm version is pinned by the `packageManager` field in `package.json`.
 2. `pnpm start`
 
-This will start `webpack-dev-server`, running by default
-on the port specified in `webpack/constants.js`. To view, visit `http://localhost:{PORT}`. Webpack-dev-server will watch all relevant project files, and reload the browser automatically when those files change.
+This starts the [Vite](https://vite.dev) dev server at `http://localhost:9001`, which reloads the page as you change files.
+
+The backend server and the Google API key are set per mode in `.env.development`, `.env.staging` and `.env.production`. To override one on your machine, put it in the matching `.local` file, for example `.env.development.local` for `pnpm start`. Git ignores these files. A plain `.env.local` does not work here, because the mode files take precedence over it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for more information related to development.

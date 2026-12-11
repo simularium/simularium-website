@@ -31,7 +31,7 @@ import {
 import { IconGlyphs } from "../../constants/interfaces";
 import { UIDisplayData } from "@aics/simularium-viewer";
 
-process.env.GOOGLE_API_KEY = "key";
+vi.stubEnv("VITE_GOOGLE_API_KEY", "key");
 describe("General utilities", () => {
     describe("toSentenceCase", () => {
         it("returns an empty string as is", () => {

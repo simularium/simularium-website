@@ -11,7 +11,7 @@
     "preserveConstEnums": true,
     "sourceMap": true,
     "strict": true,
-    "module": "ES6",
+    "module": "ESNext",
     "resolveJsonModule": true,
     "esModuleInterop": true,
     "plugins": [

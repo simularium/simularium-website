@@ -79,7 +79,7 @@ import {
 } from "./conversion-data-types";
 
 const netConnectionSettings: NetConnectionParams = {
-    serverIp: process.env.BACKEND_SERVER_IP,
+    serverIp: import.meta.env.VITE_BACKEND_SERVER_IP,
     serverPort: 443,
 };
 
