@@ -83,7 +83,9 @@ export const getRedirectUrl = (url: string, fileName: string | undefined) => {
 };
 
 export const getGoogleApiUrl = (id: string) => {
-    return `https://www.googleapis.com/drive/v2/files/${id}?alt=media&key=${process.env.GOOGLE_API_KEY}`;
+    return `https://www.googleapis.com/drive/v2/files/${id}?alt=media&key=${
+        import.meta.env.VITE_GOOGLE_API_KEY
+    }`;
 };
 
 export const getUserTrajectoryUrl = (url: string, fileId?: string) => {
