@@ -32,6 +32,6 @@ To run this application in development:
 
 This starts the [Vite](https://vite.dev) dev server at `http://localhost:9001`, which reloads the page as you change files.
 
-The backend server and the Google API key are set per mode in `.env.development`, `.env.staging` and `.env.production`. To override one on your machine, put it in `.env.local`, which git ignores.
+The backend server and the Google API key are set per mode in `.env.development`, `.env.staging` and `.env.production`. To override one on your machine, put it in the matching `.local` file, for example `.env.development.local` for `pnpm start`. Git ignores these files. A plain `.env.local` does not work here, because the mode files take precedence over it.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for more information related to development.
