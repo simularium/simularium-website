@@ -1,4 +1,4 @@
-import { jest } from "@jest/globals";
+import type { Mock } from "vitest";
 import {
     URL_PARAM_KEY_FILE_NAME,
     URL_PARAM_KEY_USER_URL,
@@ -483,7 +483,7 @@ describe("User Url handling", () => {
             // Mock the clipboard API
             Object.defineProperty(navigator, "clipboard", {
                 value: {
-                    writeText: jest.fn(),
+                    writeText: vi.fn(),
                 },
                 writable: true,
                 configurable: true,
@@ -491,7 +491,7 @@ describe("User Url handling", () => {
         });
 
         beforeEach(() => {
-            jest.clearAllMocks();
+            vi.clearAllMocks();
         });
 
         it("should copy text to clipboard", async () => {
@@ -505,9 +505,8 @@ describe("User Url handling", () => {
         it("should handle error if writing to clipboard fails", async () => {
             const text = "Hello, World!";
             const error = new Error("Failed to write to clipboard");
-            console.error = jest.fn<(err: unknown) => void>();
-            const writeTextMock = navigator.clipboard
-                .writeText as jest.MockedFunction<
+            console.error = vi.fn<(err: unknown) => void>();
+            const writeTextMock = navigator.clipboard.writeText as Mock<
                 typeof navigator.clipboard.writeText
             >;
             writeTextMock.mockRejectedValueOnce(error);

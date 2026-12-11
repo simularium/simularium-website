@@ -15,11 +15,6 @@
     "@babel/preset-typescript"
   ],
   "env": {
-    "test": {
-      "presets": [
-        ["@babel/preset-env", { "targets": { "node": "current" }, "modules": false }]
-      ]
-    },
     "commonjs": {
       "presets": [["@babel/preset-env", { "modules": true }]]
     }

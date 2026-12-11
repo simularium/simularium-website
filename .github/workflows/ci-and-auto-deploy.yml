@@ -32,7 +32,9 @@ jobs:
               with:
                   persist-credentials: false
             - uses: ./.github/actions/setup
-            - run: pnpm test
+            - run: pnpm coverage
+            - name: Add the coverage totals to the run summary
+              run: node scripts/coverage-summary.mjs >> "$GITHUB_STEP_SUMMARY"
 
     typeCheck:
         name: Type Check

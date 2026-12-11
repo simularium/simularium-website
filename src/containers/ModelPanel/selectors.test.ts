@@ -1,4 +1,3 @@
-import { jest } from "@jest/globals";
 import { initialState, State } from "../../state";
 import {
     getSelectAllVisibilityMap,
@@ -148,10 +147,8 @@ describe("ModelPanel selectors", () => {
         });
         it("Instead of crashing, skips a check for an agent if it is missing from agentVisibilityMap for some reason", () => {
             // No need to print out the console.warn from getIsSharedCheckboxIndeterminate
-            // in the Jest test results
-            jest.spyOn(global.console, "warn").mockImplementation(() =>
-                jest.fn()
-            );
+            // in the test results
+            vi.spyOn(global.console, "warn").mockImplementation(() => vi.fn());
 
             const mockAgentVisibilityMap = {
                 agentWithChildren1: [],
