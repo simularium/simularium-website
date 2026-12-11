@@ -35,7 +35,7 @@ const CustomDropdown: React.FC<CustomDropdownProps> = ({
 
     const triggerRef = useRef<HTMLElement | null>(null);
     const dropdownRef = useRef<HTMLDivElement | null>(null);
-    const closeTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+    const closeTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
     /**
      * Prevents the menu wrapper from capturing focus,

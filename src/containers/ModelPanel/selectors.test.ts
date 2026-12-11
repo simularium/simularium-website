@@ -148,7 +148,7 @@ describe("ModelPanel selectors", () => {
         it("Instead of crashing, skips a check for an agent if it is missing from agentVisibilityMap for some reason", () => {
             // No need to print out the console.warn from getIsSharedCheckboxIndeterminate
             // in the test results
-            vi.spyOn(global.console, "warn").mockImplementation(() => vi.fn());
+            vi.spyOn(console, "warn").mockImplementation(() => vi.fn());
 
             const mockAgentVisibilityMap = {
                 agentWithChildren1: [],

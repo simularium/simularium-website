@@ -122,7 +122,7 @@ export interface SetUrlParamsAction {
 }
 
 export interface HealthCheckTimeout {
-    [requestId: string]: NodeJS.Timeout;
+    [requestId: string]: ReturnType<typeof setTimeout>;
 }
 
 export enum ConversionStatus {
