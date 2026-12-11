@@ -27,8 +27,8 @@ Submit a GitHub issue with any bug reports or feature requests, or talk to us on
 
 To run this application in development: 
 
-1. `npm i` to install dependencies 
-2. `npm start`
+1. `pnpm install` to install dependencies. You need Node (the version in `.nvmrc`) and [pnpm](https://pnpm.io/installation); the pnpm version is pinned by the `packageManager` field in `package.json`.
+2. `pnpm start`
 
 This will start `webpack-dev-server`, running by default
 on the port specified in `webpack/constants.js`. To view, visit `http://localhost:{PORT}`. Webpack-dev-server will watch all relevant project files, and reload the browser automatically when those files change.

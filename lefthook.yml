@@ -1,0 +1,11 @@
+# Use standard glob rules, where ** also matches files directly inside the folder.
+glob_matcher: doublestar
+output:
+    - summary
+    - failure
+pre-commit:
+    jobs:
+        - name: format
+          glob: "src/**/*.{ts,tsx,js,jsx}"
+          run: pnpm exec prettier --write {staged_files}
+          stage_fixed: true

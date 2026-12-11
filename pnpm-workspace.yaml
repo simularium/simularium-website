@@ -1,0 +1,12 @@
+# Install scripts are off unless a package is listed here as true. None of
+# these need theirs: they print funding messages, or fall back to a prebuilt
+# binary.
+allowBuilds:
+    "@fortawesome/fontawesome-common-types": false
+    "@fortawesome/fontawesome-free": false
+    "@fortawesome/fontawesome-svg-core": false
+    "@fortawesome/free-solid-svg-icons": false
+    "@parcel/watcher": false
+    core-js: false
+    es5-ext: false
+    lefthook: false
