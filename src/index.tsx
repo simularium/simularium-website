@@ -1,7 +1,3 @@
-import "core-js/es6/map";
-import "core-js/es6/promise";
-import "core-js/es6/set";
-
 import React, { useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { Provider, useDispatch, batch } from "react-redux";
