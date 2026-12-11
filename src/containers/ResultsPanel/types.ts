@@ -1,4 +1,4 @@
-import { PlotParams } from "react-plotly.js";
+import type { Data, Layout as PlotlyLayout } from "plotly.js";
 
 // TODO: import from observable manager
 export interface ScatterTrace {
@@ -40,7 +40,10 @@ export interface RawPlotParams {
     layout: Layout;
 }
 
-export interface PlotConfig extends PlotParams {
+// A plot with its Plotly layout and styling applied
+export interface PlotConfig {
     key: string;
     shouldRenderTimeIndicator: boolean;
+    data: Data[];
+    layout: Partial<PlotlyLayout>;
 }

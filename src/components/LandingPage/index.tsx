@@ -263,9 +263,9 @@ const LandingPage = (): JSX.Element => {
                             their contributions to Simularium
                         </h2>
                         <br />
-                        <ReactMarkdown className={styles.markdown}>
-                            {markdownProcessed}
-                        </ReactMarkdown>
+                        <div className={styles.markdown}>
+                            <ReactMarkdown>{markdownProcessed}</ReactMarkdown>
+                        </div>
                     </div>
                 </div>
             </Content>

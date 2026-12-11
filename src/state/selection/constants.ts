@@ -3,8 +3,6 @@ const BRANCH_NAME = "selection";
 const makeSelectConstant = (constant: string) =>
     makeConstant(BRANCH_NAME, constant);
 
-export const DESELECT_FILE = makeSelectConstant("deselect-file");
-export const SELECT_FILE = makeSelectConstant("select-file");
 export const SELECT_METADATA = makeSelectConstant("select_metadata");
 export const CHANGE_TIME_HEAD = makeSelectConstant("change-time-head");
 export const SIDE_PANEL_COLLAPSED = makeSelectConstant("change-content-width");
