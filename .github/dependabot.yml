@@ -1,0 +1,16 @@
+# Opens pull requests when the actions pinned in the workflows have new
+# releases, so the commit SHA pins do not go stale.
+version: 2
+updates:
+    - package-ecosystem: github-actions
+      directories:
+          - /
+          - /.github/actions/*
+      schedule:
+          interval: monthly
+      # Wait a week after a release before proposing it.
+      cooldown:
+          default-days: 7
+      groups:
+          actions:
+              patterns: ["*"]

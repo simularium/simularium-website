@@ -1,0 +1,19 @@
+name: Set up Node and pnpm
+description: >-
+    Installs the Node version from .nvmrc, the pnpm version from the
+    packageManager field in package.json, and the dependencies.
+    Run actions/checkout first.
+runs:
+    using: composite
+    steps:
+        - uses: actions/setup-node@6044e13b5dc448c55e2357c09f80417699197238 # v6.2.0
+          with:
+              node-version-file: .nvmrc
+              # No dependency cache, so a deploy can never pick up a poisoned one.
+              package-manager-cache: false
+        - name: Install pnpm
+          shell: bash
+          run: npm install -g "$(node -p "require('./package.json').packageManager")"
+        - name: Install dependencies
+          shell: bash
+          run: pnpm install --frozen-lockfile
